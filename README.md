@@ -33,3 +33,7 @@ Java 17 · Spring Boot 3.1 · Spring Security 6 · OAuth2 Resource Server (Nimbu
 
 ---
 Built by [Dishant Kushwaha](https://dishantkkk.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dishantkkk)
+
+## Configuration
+
+Set `DB_PASSWORD` (and `DB_USERNAME` if not `root`) before running.
